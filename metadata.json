@@ -1,0 +1,5 @@
+{
+  "name": "Cloud Student Management System",
+  "description": "A full-stack CRUD application built with FastAPI and modern HTML/JS, designed for containerized deployment on Google Cloud Run.",
+  "requestFramePermissions": []
+}

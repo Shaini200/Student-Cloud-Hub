@@ -1,0 +1,46 @@
+
+{
+	"info": {
+		"_postman_id": "b1a2c3d4-e5f6-7890-abcd-1234567890ab",
+		"name": "Student Management API",
+		"description": "API testing collection for Cloud Application Project",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Students",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/students",
+					"host": ["{{base_url}}"],
+					"path": ["api", "students"]
+				}
+			}
+		},
+		{
+			"name": "Create Student",
+			"request": {
+				"method": "POST",
+				"header": [{"key": "Content-Type", "value": "application/json"}],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Test Student\",\n    \"age\": 20,\n    \"grade\": \"A\",\n    \"email\": \"test@student.com\"\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/api/students",
+					"host": ["{{base_url}}"],
+					"path": ["api", "students"]
+				}
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8080",
+			"type": "string"
+		}
+	]
+}
